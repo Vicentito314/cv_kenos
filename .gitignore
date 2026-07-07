@@ -1,0 +1,6 @@
+...existing code...
+# Ignorar variables de entorno
+.env
+.env.local
+.env.*.local
+...existing code...

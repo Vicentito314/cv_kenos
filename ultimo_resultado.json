@@ -1,0 +1,50 @@
+{
+  "nombre_candidato": "Juanito Valderrama Martinez",
+  "puntuacion_match": 25,
+  "nivel_match": "Bajo",
+  "resumen_general": "Juanito Valderrama es un desarrollador .NET con aproximadamente dos años de experiencia en el desarrollo de aplicaciones ERP, utilizando tecnologías como C#, WinForms, Blazor, SQL Server y Docker. Aunque posee habilidades relevantes en SQL, Docker e integración de APIs, el perfil del puesto requiere un desarrollador Backend Python con 3+ años de experiencia en Django o FastAPI, así como conocimientos de NoSQL y CI/CD, requisitos que el candidato no cumple en su stack tecnológico principal ni en el nivel de experiencia.",
+  "puntos_fuertes": [
+    "Experiencia con bases de datos SQL (SQL Server, PostgreSQL)",
+    "Conocimientos y experiencia con Docker y Docker Compose",
+    "Nivel de inglés intermedio (B1)",
+    "Experiencia en desarrollo de APIs e integración de plataformas",
+    "Habilidades blandas relevantes como trabajo en equipo, resolución de problemas y adaptabilidad"
+  ],
+  "puntos_debiles": [
+    "Falta de experiencia en Python, que es el lenguaje principal del puesto",
+    "No tiene experiencia con frameworks Python como Django o FastAPI",
+    "Menos de 3 años de experiencia en desarrollo de software (tiene aproximadamente 2 años)",
+    "No se menciona experiencia con bases de datos NoSQL",
+    "No se menciona experiencia con CI/CD",
+    "No se menciona experiencia con AWS o Kubernetes (requisitos valorados)"
+  ],
+  "requisitos_no_cubiertos": [
+    "Experiencia con Python (lenguaje principal)",
+    "Experiencia con Django o FastAPI",
+    "3+ años de experiencia (el candidato tiene ~2 años)",
+    "Conocimientos de bases de datos NoSQL",
+    "Experiencia con CI/CD",
+    "Experiencia con AWS (valorado)",
+    "Conocimientos de Kubernetes (valorado)"
+  ],
+  "preguntas_entrevista_tecnica": [
+    {
+      "pregunta": "Tu CV muestra una sólida experiencia en el ecosistema .NET. ¿Tienes alguna experiencia o proyecto personal con Python, Django o FastAPI que no esté reflejado en tu currículum?",
+      "motivo": "Validar si existe alguna exposición a la tecnología principal del puesto, que no es evidente en el CV."
+    },
+    {
+      "pregunta": "El puesto requiere 3+ años de experiencia en desarrollo backend. Tu CV indica aproximadamente dos años. ¿Podrías detallar tu experiencia y cómo crees que podrías compensar la diferencia en años de experiencia requeridos para este rol?",
+      "motivo": "Aclarar el nivel de experiencia y evaluar la autoconfianza y capacidad de justificación del candidato frente a un requisito clave."
+    },
+    {
+      "pregunta": "Mencionas experiencia con bases de datos SQL. ¿Podrías describir tu familiaridad con bases de datos NoSQL y si has tenido la oportunidad de trabajar con alguna de ellas?",
+      "motivo": "Validar la ausencia de un requisito duro (conocimientos de NoSQL)."
+    },
+    {
+      "pregunta": "El puesto valora experiencia con CI/CD, AWS y Kubernetes. ¿Tienes algún conocimiento o interés en estas áreas y cómo te mantienes actualizado con las tendencias en DevOps y cloud?",
+      "motivo": "Explorar la proactividad y capacidad de aprendizaje en áreas valoradas y no cubiertas por el CV."
+    }
+  ],
+  "recomendacion": "No recomendado",
+  "advertencias": []
+}
